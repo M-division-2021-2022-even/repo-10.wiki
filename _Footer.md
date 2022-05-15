@@ -15,8 +15,9 @@ As in the image the master bot does the slave bot also does the same and the mas
 As in this image the slave bot has successfully placed the marker on the other side. 
 
 Source:
-https://www.youtube.com/watch?v=O4XgOaa-ESM
-https://www.youtube.com/watch?v=ADJGxOrEZAM
+
+1. https://www.youtube.com/watch?v=O4XgOaa-ESM
+2. https://www.youtube.com/watch?v=ADJGxOrEZAM
 
 Components used:
 - Arudino Nano
