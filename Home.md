@@ -2,3 +2,5 @@
 
 * [Team Information](https://github.com/M-division-2021-2022-even/repo-10/wiki/1.-Team-Information)
 * [Pertinent Information](https://github.com/M-division-2021-2022-even/repo-10/wiki/2.-Pertinent-Information)
+* [Problem Definition]
+* [Concept Generation]
