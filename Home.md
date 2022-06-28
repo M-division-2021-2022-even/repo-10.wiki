@@ -6,3 +6,4 @@
 * [Concept Generation](https://github.com/M-division-2021-2022-even/repo-10/wiki/4.-Concept-Generation)
 * [Concept Evaluation And Product Architecture](https://github.com/M-division-2021-2022-even/repo-10/wiki/5.-Concept-Evaluation-And-Product-Architecture)
 * [Virtual Implementation](https://github.com/M-division-2021-2022-even/repo-10/wiki/6.Virtual-Implementation)
+* [Motor Sizing and Battery Sizing]
